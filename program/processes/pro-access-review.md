@@ -20,6 +20,9 @@ systems:
 - okta
 last_reviewed: '2026-07-10'
 next_review: '2027-07-10'
+migrated_from:
+- url: https://wiki.example.com/security/access-certification
+  date: '2025-02-11'
 ---
 
 # Access Certification Process
