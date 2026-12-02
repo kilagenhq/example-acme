@@ -19,7 +19,16 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '5.1'
-  text: Defined log sources are collected centrally
+  text: |
+    The following source families are collected centrally:
+
+    - cloud audit;
+    - identity provider;
+    - edge and WAF;
+    - endpoint;
+    - application;
+    - build;
+    - database access within the cardholder data environment.
   how_demonstrated: Coverage report from the platform, showing every defined source, when it last delivered, and what is missing.
   evidence: [log-source-coverage]
   frameworks:
@@ -34,7 +43,11 @@ requirements:
     iso_27017:
     - CLD.12.4.5
 - ref: '5.2'
-  text: Logs are retained for at least twelve months, three months immediately available
+  text: |
+    Logs are retained for at least twelve months, of which the most recent
+    three are immediately searchable. Acme retains thirteen months hot and
+    twenty-five in archive, which exceeds the requirement deliberately, to cover an
+    investigation that starts late.
   how_demonstrated: Retention configuration and archive policy, from elastic-siem, aws.
   frameworks:
     iso_27001:
@@ -44,7 +57,10 @@ requirements:
     nist_csf:
     - PR.PS
 - ref: '5.3'
-  text: The log record is protected against modification and deletion
+  text: |
+    Logs are written to an account with separate credentials and a write-once
+    retention policy. No operator, including a platform administrator, can delete a
+    log within its retention period.
   how_demonstrated: Bucket policy and access review of the log account, from aws.
   frameworks:
     iso_27001:
@@ -54,7 +70,15 @@ requirements:
     soc2:
     - CC7.2
 - ref: '5.4'
-  text: Alerts reach a human within the times set by severity
+  text: |
+    Alerts reach a human within the following times:
+
+    | Severity | Acknowledgement | Out of hours |
+    |---|---|---|
+    | Critical | 15 minutes | Paged |
+    | High | 30 minutes | Paged |
+    | Medium | Next business day | Queued |
+    | Low | Weekly review | Queued |
   how_demonstrated: Time from alert raised to human acknowledgement, by severity, from the on-call tool.
   evidence: [alert-acknowledgement-times]
   frameworks:
@@ -66,7 +90,10 @@ requirements:
     - DE.AE
     - RS.MA
 - ref: '5.5'
-  text: System clocks are synchronised to a common source
+  text: |
+    All systems synchronise their clocks to a common time source. Correlation
+    across sources is worthless without it, and a disputed timeline is worse than
+    no timeline.
   how_demonstrated: Time source configuration, from aws.
   frameworks:
     iso_27001:
@@ -74,8 +101,28 @@ requirements:
     pci_dss_4_0_1:
     - '10'
 - ref: '5.6'
-  text: Administrative actions on critical systems generate an alert
+  text: |
+    Administrative actions on the identity provider, the key management service
+    and the cardholder data environment generate an alert, not merely a log entry.
   how_demonstrated: Alert rules on administrative events, from elastic-siem.
+- ref: '5.7'
+  title: Cardholder data environment
+- ref: '5.7.1'
+  text: |
+    Security events, and the logs of every system component in the cardholder
+    data environment, are reviewed at least once a day.
+  how_demonstrated: Daily review record in the SIEM, signed off by the SecOps analyst on duty.
+  frameworks:
+    pci_dss_4_0_1:
+    - '10'
+- ref: '5.7.2'
+  text: |
+    Audit logs of the cardholder data environment are kept for at least twelve
+    months, the most recent three of them immediately available for analysis.
+  how_demonstrated: Retention configuration of the cardholder data environment's log indices, from elastic-siem.
+  frameworks:
+    pci_dss_4_0_1:
+    - '10'
 version: '1.2'
 capabilities:
 - secops.alert-triage

@@ -17,7 +17,9 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '8.1'
-  text: Every information security risk is recorded in the register with an owner
+  text: |
+    Every information security risk is recorded in `program/risks/` with a named
+    owner, a risk category from `risk-taxonomy.yml`, and at least one root cause.
   how_demonstrated: The risk register itself, from program/risks/.
   frameworks:
     nist_csf:
@@ -25,7 +27,9 @@ requirements:
     soc2:
     - CC3.1
 - ref: '8.2'
-  text: Risks are scored on the common likelihood and impact scales
+  text: |
+    Risks are scored on the likelihood and impact scales below. Both are
+    mandatory; an unscored risk is not a risk, it is a note.
   how_demonstrated: Likelihood and impact on every risk, recorded in the document’s own frontmatter.
   frameworks:
     nist_csf:
@@ -33,7 +37,11 @@ requirements:
     soc2:
     - CC3.2
 - ref: '8.3'
-  text: Treatment is decided and acceptance is made by the authorised role
+  text: |
+    Every risk carries a treatment decision — `mitigate`, `avoid`, `transfer`
+    or `accept`. Acceptance of a `high` or `critical` risk is made by the CTO;
+    `medium` and below by the CISO. The decision is recorded on the risk, not in a
+    meeting note.
   how_demonstrated: Treatment and owner on every risk, recorded in the document’s own frontmatter.
   frameworks:
     nist_csf:
@@ -42,7 +50,9 @@ requirements:
     - CC3.4
     - CC9.1
 - ref: '8.4'
-  text: The register is reviewed quarterly by the security committee
+  text: |
+    The register is reviewed by the security committee quarterly, and any risk
+    whose score has changed is re-scored at that review.
   how_demonstrated: Minutes of the quarterly security committee, showing the register as reviewed and the decisions taken.
   evidence: [security-committee-minutes]
   frameworks:
@@ -51,7 +61,10 @@ requirements:
     soc2:
     - CC4.1
 - ref: '8.5'
-  text: Severity is derived from the matrix and never set by hand
+  text: |
+    Severity is the product of likelihood and impact read off the matrix below.
+    It is never set by hand, and CI rejects a risk whose severity does not match
+    its own scores.
   how_demonstrated: CI validation of severity against the matrix, from the pipeline run on every pull request.
 version: '1.2'
 capabilities:

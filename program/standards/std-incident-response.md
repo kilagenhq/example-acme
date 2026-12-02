@@ -20,7 +20,10 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '7.1'
-  text: A documented plan names the roles and the decision points
+  text: |
+    A documented incident response plan names the incident commander, the
+    communications lead, the technical lead and the legal contact, and states the
+    decision points at which each is engaged.
   how_demonstrated: The plan itself and named roles, from program/roles/, this repository.
   frameworks:
     iso_27001:
@@ -32,7 +35,17 @@ requirements:
     nist_csf:
     - RS.MA
 - ref: '7.2'
-  text: Incidents are classified on the common severity scale and escalated accordingly
+  text: |
+    Incidents are classified using the severity scale in `std-risk-framework`.
+    Classification is provisional at declaration and revisited as facts arrive;
+    under-classification is corrected upward without ceremony.
+
+    | Severity | Example | Commander | Notification |
+    |---|---|---|---|
+    | Critical | Cardholder data confirmed exposed | CTO | Schemes, supervisory authority, merchants |
+    | High | Workforce account compromise with production access | CISO | Merchants if affected |
+    | Medium | Contained malware on a single endpoint | Analyst | Internal only |
+    | Low | Phishing email reported, no click | Analyst | Internal only |
   how_demonstrated: Severity recorded on each incident, from inc-* documents.
   frameworks:
     iso_27001:
@@ -42,7 +55,11 @@ requirements:
     nist_csf:
     - RS.MA
 - ref: '7.3'
-  text: Notification obligations are met within the regulatory deadlines
+  text: |
+    Notification obligations are met within their deadlines: 72 hours to the
+    supervisory authority for a personal data breach, and immediately to the card
+    schemes on suspected cardholder data compromise. The clock starts at awareness,
+    not at confirmation.
   how_demonstrated: Notification timestamps against awareness time, from inc-* documents.
   frameworks:
     iso_27001:
@@ -56,7 +73,10 @@ requirements:
     iso_27018:
     - A.10.1
 - ref: '7.4'
-  text: Every incident rated high or above gets a postmortem with tracked actions
+  text: |
+    Every incident rated `high` or above gets a written postmortem recorded as
+    an `inc-*` document, blameless in tone, with actions tracked to closure in the
+    tracker. The document is immutable once published.
   how_demonstrated: Postmortems and closed action tickets, from inc-*, jira.
   frameworks:
     iso_27001:
@@ -67,7 +87,10 @@ requirements:
     - ID.IM
     - RC.CO
 - ref: '7.5'
-  text: The plan is exercised at least annually
+  text: |
+    The plan is exercised at least annually. The exercise must include the
+    executive and legal participants, not only the security team — an exercise that
+    only tests the people who wrote the plan tests nothing.
   how_demonstrated: Report of the annual exercise, naming the scenario, who took part, what it found and what changed afterwards.
   evidence: [incident-response-exercise]
   frameworks:

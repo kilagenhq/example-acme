@@ -21,7 +21,16 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '6.1'
-  text: Data assets carry a classification that determines their controls
+  text: |
+    Every data asset carries one of four classifications, and the
+    classification determines the minimum controls:
+
+    | Classification | Encryption | Access | Sharing |
+    |---|---|---|---|
+    | Restricted | In transit and at rest, tokenised where possible | Named roles only, logged | Never outside Acme |
+    | Confidential | In transit and at rest | Role-based, reviewed quarterly | Under contract only |
+    | Internal | In transit | All staff | Not published |
+    | Public | In transit | All staff | Unrestricted |
   how_demonstrated: Classification on every data asset, from program/data-assets/.
   frameworks:
     iso_27001:
@@ -32,7 +41,10 @@ requirements:
     nist_csf:
     - ID.AM
 - ref: '6.2'
-  text: All data in transit is encrypted with approved protocols
+  text: |
+    Data in transit is encrypted with TLS 1.2 or above. Weak ciphers are
+    disabled at the edge and between services within the cardholder data
+    environment.
   how_demonstrated: TLS configuration and continuous monitoring, from cloudflare.
   frameworks:
     iso_27001:
@@ -46,7 +58,10 @@ requirements:
     iso_27018:
     - A.11.6
 - ref: '6.3'
-  text: All data at rest is encrypted, and cardholder data is tokenised
+  text: |
+    Data at rest is encrypted at the storage layer, including backups and
+    snapshots. The primary account number is tokenised; the only system able to
+    reverse a token is the tokenisation service.
   how_demonstrated: Encryption-at-rest settings for every store holding cardholder or personal data, and the tokenisation vault attestation.
   evidence: [encryption-at-rest]
   frameworks:
@@ -57,7 +72,10 @@ requirements:
     nist_csf:
     - PR.DS
 - ref: '6.4'
-  text: Keys follow a documented lifecycle and are held apart from the data
+  text: |
+    Keys are generated, stored, rotated and destroyed under a documented
+    lifecycle, held in the key management service, and separated by environment and
+    data class. Annual rotation is automatic; emergency rotation is a runbook.
   how_demonstrated: Key policies, rotation state, access review, from aws-kms.
   frameworks:
     iso_27001:
@@ -67,7 +85,11 @@ requirements:
     nist_csf:
     - PR.DS
 - ref: '6.5'
-  text: Data is retained only for its stated period and then disposed of
+  text: |
+    Each data asset records a retention period and the reason for it. Data past
+    its period is deleted or irreversibly anonymised. Automated deletion exists for
+    logs; everything else is a scheduled manual task, and that difference is a
+    known gap.
   how_demonstrated: Retention schedule and deletion job records, from program/data-assets/.
   frameworks:
     iso_27001:
@@ -81,7 +103,10 @@ requirements:
     iso_27018:
     - A.10.3
 - ref: '6.6'
-  text: Sensitive data leaving Acme through monitored channels is detected
+  text: |
+    Sensitive data leaving through monitored channels is detected and, where
+    the rule is confident, blocked. Only outbound email is monitored today; file
+    sharing and endpoints are not, and the shortfall is recorded as a gap.
   how_demonstrated: DLP rules and quarantine events, from google-workspace.
   frameworks:
     iso_27001:

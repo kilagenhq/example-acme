@@ -19,7 +19,11 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '1.1'
-  text: Every person has a unique account; shared credentials are prohibited
+  text: |
+    Every person accessing an Acme system does so under an account identifying
+    them individually. Shared credentials are prohibited; where a supplier offers
+    no per-user model, the credential is held in the managed vault and its use is
+    recorded.
   how_demonstrated: Quarterly export of every account from the identity provider, reconciled against the HR record by the IT Manager.
   evidence: [account-inventory]
   frameworks:
@@ -34,7 +38,10 @@ requirements:
     iso_27018:
     - A.11.8
 - ref: '1.2'
-  text: Phishing-resistant MFA on all workforce authentication
+  text: |
+    All workforce authentication requires a second factor. Phishing-resistant
+    factors are mandatory for administrative accounts and for any account with
+    access to the cardholder data environment.
   how_demonstrated: Authenticator enrolment report from the identity provider, showing the factor type held by each account.
   evidence: [mfa-enrolment-report]
   frameworks:
@@ -47,7 +54,10 @@ requirements:
     nist_csf:
     - PR.AA
 - ref: '1.3'
-  text: Applications authenticate against the identity provider
+  text: |
+    Applications added to the estate authenticate against the identity provider
+    over SAML or OIDC. An application that cannot is either replaced or covered by
+    an approved exception with compensating controls.
   how_demonstrated: Application list with authentication method, exported from okta.
   frameworks:
     iso_27001:
@@ -55,7 +65,10 @@ requirements:
     soc2:
     - CC6.1
 - ref: '1.4'
-  text: Access is provisioned and revoked from the HR record within defined deadlines
+  text: |
+    Accounts are provisioned from the HR record on hire, adjusted on role
+    change and disabled on departure. Disablement completes within 24 hours of the
+    leaving date and within 4 hours where the departure is involuntary.
   how_demonstrated: Provisioning and deprovisioning timestamps against HR dates, from okta.
   frameworks:
     iso_27001:
@@ -70,7 +83,10 @@ requirements:
     iso_27018:
     - A.11.10
 - ref: '1.5'
-  text: Entitlements are certified by the system owner on a defined cycle
+  text: |
+    System owners certify who holds access to their system and at what level:
+    quarterly for systems in the cardholder data environment, annually elsewhere.
+    Entitlements not confirmed during a certification are removed.
   how_demonstrated: Quarterly access review campaign, signed off per system by its named owner.
   evidence: [access-review]
   frameworks:
@@ -85,7 +101,11 @@ requirements:
     iso_27018:
     - A.11.9
 - ref: '1.6'
-  text: Administrative access is time-bound and approved
+  text: |
+    Administrative rights are requested, approved and time-bound rather than
+    held permanently. Until the privileged access capability is in place, the
+    compensating control is the quarterly certification in 1.5 and the alerting on
+    administrative actions required by `std-logging-monitoring`.
   how_demonstrated: Export of standing and time-bound administrative grants from the privileged access tool, with the approval on each.
   evidence: [privileged-access-grants]
   frameworks:

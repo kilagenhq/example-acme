@@ -19,7 +19,10 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '2.1'
-  text: Every change is reviewed by someone other than its author
+  text: |
+    Every change is reviewed and approved by someone other than its author
+    before merge. Changes to the cardholder data environment require two approvals,
+    one from the platform team.
   how_demonstrated: Branch protection settings exported from the forge, showing review required on every protected branch.
   evidence: [branch-protection-settings]
   frameworks:
@@ -31,7 +34,10 @@ requirements:
     nist_csf:
     - PR.PS
 - ref: '2.2'
-  text: Static analysis runs on every pull request and blocks on high findings
+  text: |
+    Static analysis runs on every pull request. High and critical findings
+    block the merge; medium and below are triaged within the sprint. Suppressions
+    require a reason and an expiry date.
   how_demonstrated: Pipeline configuration showing the static analysis gate, with a sample run that blocked on a high finding.
   evidence: [sast-gate]
   frameworks:
@@ -42,7 +48,10 @@ requirements:
     nist_csf:
     - PR.PS
 - ref: '2.3'
-  text: Dependencies are scanned continuously and patched within the deadlines
+  text: |
+    Dependencies are scanned continuously and patched within the deadlines in
+    `std-vulnerability-management`. A dependency with no upstream fix is escalated
+    as a gap, not silently accepted.
   how_demonstrated: Dependency scanner report listing open findings by severity against the remediation deadlines.
   evidence: [dependency-findings]
   frameworks:
@@ -53,7 +62,10 @@ requirements:
     nist_csf:
     - PR.PS
 - ref: '2.4'
-  text: Secrets are never committed; a leaked secret is rotated within 4 hours
+  text: |
+    Credentials, keys and tokens are never committed. Push protection is
+    enabled on all repositories; a secret that reaches a remote is treated as
+    compromised and rotated within 4 hours, following `rb-rotate-leaked-secret`.
   how_demonstrated: Secret scanning configuration, and the rotation record for every secret it has caught.
   evidence: [secret-scanning]
   frameworks:
@@ -64,7 +76,11 @@ requirements:
     nist_csf:
     - PR.DS
 - ref: '2.5'
-  text: Images and infrastructure code are scanned before deployment
+  text: |
+    Container images are scanned before publication and fail the build on
+    critical findings. Infrastructure-as-code is scanned on every pull request;
+    findings are advisory until the platform baseline is agreed, and that gap is
+    tracked.
   how_demonstrated: Build logs showing scan results, from trivy.
   frameworks:
     iso_27001:
@@ -74,7 +90,10 @@ requirements:
     iso_27017:
     - CLD.9.5.2
 - ref: '2.6'
-  text: New services and payment flow changes are threat modelled
+  text: |
+    A new service, or a change to a payment flow, is threat modelled before
+    implementation. The model is recorded as a `TM-*` document and reviewed when the
+    design changes.
   how_demonstrated: Threat models in `program/threat-models/`, held in this repository.
   frameworks:
     iso_27001:
@@ -82,7 +101,9 @@ requirements:
     nist_csf:
     - ID.RA
 - ref: '2.7'
-  text: Production data is never used in non-production environments
+  text: |
+    Production data is not copied into staging, analytics or a developer
+    machine. Non-production environments use synthetic or tokenised data.
   how_demonstrated: Environment configuration and access reviews, from aws.
   frameworks:
     iso_27001:

@@ -21,7 +21,11 @@ approved_by:
 - role-security-committee
 requirements:
 - ref: '4.1'
-  text: Every system in use is recorded in the inventory
+  text: |
+    Every system in use is named in `program/model/systems.yml`, and every
+    document that touches it names it in `systems:`. A system nobody can name there
+    is not approved for use. The record itself — what it runs on, who pays for it,
+    when it was last patched — stays in the estate, at the end of that entry's URL.
   how_demonstrated: Reconciliation of the inventory against the cloud accounts and the endpoint agent, with the unmatched list.
   evidence: [inventory-reconciliation]
   frameworks:
@@ -34,7 +38,10 @@ requirements:
     nist_csf:
     - ID.AM
 - ref: '4.2'
-  text: Every system has a named owner and a second owner
+  text: |
+    Every system has a named owner and a second owner in the estate's
+    inventory, both recorded as roles rather than people. The second owner exists
+    so that ownership survives a holiday and a resignation.
   how_demonstrated: Owner and second owner per system, from the estate’s inventory. This repository names systems; it does not own their records.
   frameworks:
     iso_27001:
@@ -44,7 +51,11 @@ requirements:
     nist_csf:
     - ID.AM
 - ref: '4.3'
-  text: Criticality and CIA ratings are recorded for systems in scope
+  text: |
+    Systems in the cardholder data environment, and any system rated `high` or
+    above, carry criticality, CIA ratings and recovery objectives in that same
+    inventory. This repository does not mirror them: a copy taken once is a number
+    nobody re-checks.
   how_demonstrated: Criticality, CIA ratings and recovery objectives per system, from the estate’s inventory. Recorded here only for business processes.
   frameworks:
     iso_27001:
@@ -52,7 +63,10 @@ requirements:
     nist_csf:
     - ID.AM
 - ref: '4.4'
-  text: Data assets are inventoried, classified and linked to the systems processing them
+  text: |
+    Data assets are inventoried as `da-*` documents, classified under
+    `pol-data-protection`, and linked from the systems that process them. A system
+    holding restricted data without a corresponding data asset is a gap.
   how_demonstrated: Data asset inventory and system links, from program/data-assets/.
   frameworks:
     iso_27001:
@@ -62,7 +76,10 @@ requirements:
     nist_csf:
     - ID.AM
 - ref: '4.5'
-  text: Inventory records are confirmed at least annually
+  text: |
+    Inventory records are confirmed at least annually by their owner. The
+    review date on the document is the evidence; an overdue record is reported by
+    CI every week.
   how_demonstrated: Annual confirmation campaign, in which each owner signs that their records are still correct.
   evidence: [inventory-confirmation]
 version: '1.1'
