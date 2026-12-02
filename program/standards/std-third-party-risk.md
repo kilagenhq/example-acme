@@ -68,6 +68,17 @@ requirements:
 version: '0.3'
 capabilities:
 - grc.vendor-risk-management
+history:
+- version: '0.3'
+  date: '2026-08-20'
+  change: 'Tiering aligned to the shared severity scale; awaiting committee approval'
+  approved_by:
+  - role-ciso
+- version: '0.1'
+  date: '2026-06-18'
+  change: 'First draft'
+  approved_by:
+  - role-ciso
 last_reviewed: '2026-08-20'
 next_review: '2027-02-20'
 ---
@@ -123,10 +134,3 @@ to audit, and a data return and deletion clause on termination.
 9.4 `critical` and `important` suppliers are reassessed annually, and on any
 change to the data they process, their subprocessors, or their attestation
 status.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 0.1 | 2026-06-18 | CISO | First draft |
-| 0.3 | 2026-08-20 | CISO | Tiering aligned to the shared severity scale; awaiting committee approval |

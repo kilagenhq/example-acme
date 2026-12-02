@@ -81,6 +81,22 @@ capabilities:
 - secops.alert-triage
 - secops.log-management
 - secops.siem
+history:
+- version: '1.2'
+  date: '2026-06-02'
+  change: 'Administrative action alerting added as 5.6'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-08-19'
+  change: 'Retention raised to thirteen months hot'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-08-22'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-06-02'
 next_review: '2027-06-02'
 ---
@@ -132,11 +148,3 @@ no timeline.
 
 5.6 Administrative actions on the identity provider, the key management service
 and the cardholder data environment generate an alert, not merely a log entry.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-08-22 | Security Committee | Initial version |
-| 1.1 | 2025-08-19 | Security Committee | Retention raised to thirteen months hot |
-| 1.2 | 2026-06-02 | Security Committee | Administrative action alerting added as 5.6 |

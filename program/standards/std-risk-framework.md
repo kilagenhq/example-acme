@@ -57,6 +57,22 @@ version: '1.2'
 capabilities:
 - grc.compliance-management
 - grc.risk-management
+history:
+- version: '1.2'
+  date: '2026-02-20'
+  change: 'Severity derived from the matrix and enforced in CI'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-05-30'
+  change: 'Added control effectiveness vocabulary'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-04-18'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-02-20'
 next_review: '2027-02-20'
 ---
@@ -138,11 +154,3 @@ Recorded on each risk to explain the distance between inherent and residual
 exposure: `fully`, `substantially`, `partially`, `largely-ineffective`, `none`,
 `not-evaluated`. A control claimed as `fully` effective needs evidence; the
 default for anything untested is `not-evaluated`.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-04-18 | Security Committee | Initial version |
-| 1.1 | 2025-05-30 | Security Committee | Added control effectiveness vocabulary |
-| 1.2 | 2026-02-20 | Security Committee | Severity derived from the matrix and enforced in CI |

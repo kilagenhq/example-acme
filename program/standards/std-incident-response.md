@@ -81,6 +81,17 @@ capabilities:
 - ir.incident-response-plan
 - ir.on-call-management
 - ir.tabletop-exercises
+history:
+- version: '1.1'
+  date: '2026-06-02'
+  change: 'Exercise participation widened beyond the security team'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2025-01-15'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-06-02'
 next_review: '2027-06-02'
 ---
@@ -133,10 +144,3 @@ tracker. The document is immutable once published.
 7.5 The plan is exercised at least annually. The exercise must include the
 executive and legal participants, not only the security team — an exercise that
 only tests the people who wrote the plan tests nothing.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2025-01-15 | Security Committee | Initial version |
-| 1.1 | 2026-06-02 | Security Committee | Exercise participation widened beyond the security team |

@@ -96,6 +96,22 @@ capabilities:
 - data-security.encryption-at-rest
 - data-security.encryption-in-transit
 - data-security.key-management
+history:
+- version: '1.2'
+  date: '2026-03-05'
+  change: 'Tokenisation required for the primary account number'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-07-08'
+  change: 'Classification matrix added'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-10-14'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-03-05'
 next_review: '2027-03-05'
 ---
@@ -150,11 +166,3 @@ known gap.
 6.6 Sensitive data leaving through monitored channels is detected and, where
 the rule is confident, blocked. Only outbound email is monitored today; file
 sharing and endpoints are not, and the shortfall is recorded as a gap.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-10-14 | Security Committee | Initial version |
-| 1.1 | 2025-07-08 | Security Committee | Classification matrix added |
-| 1.2 | 2026-03-05 | Security Committee | Tokenisation required for the primary account number |

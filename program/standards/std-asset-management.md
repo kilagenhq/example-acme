@@ -69,6 +69,17 @@ version: '1.1'
 capabilities:
 - data-security.data-classification
 - grc.asset-inventory
+history:
+- version: '1.1'
+  date: '2026-04-12'
+  change: 'Second owner made mandatory; recovery objectives added'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-09-30'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-04-12'
 next_review: '2027-04-12'
 ---
@@ -114,10 +125,3 @@ holding restricted data without a corresponding data asset is a gap.
 4.5 Inventory records are confirmed at least annually by their owner. The
 review date on the document is the evidence; an overdue record is reported by
 CI every week.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-09-30 | Security Committee | Initial version |
-| 1.1 | 2026-04-12 | Security Committee | Second owner made mandatory; recovery objectives added |

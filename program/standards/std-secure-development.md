@@ -97,6 +97,27 @@ capabilities:
 - appsec.sca
 - appsec.secrets-scanning
 - appsec.threat-modeling
+history:
+- version: '1.4'
+  date: '2026-05-08'
+  change: 'Threat modelling made mandatory for payment flows'
+  approved_by:
+  - role-security-committee
+- version: '1.3'
+  date: '2025-11-03'
+  change: 'Secret rotation deadline set at 4 hours'
+  approved_by:
+  - role-security-committee
+- version: '1.2'
+  date: '2025-06-14'
+  change: 'Added container and IaC scanning'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-05-20'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-05-08'
 next_review: '2027-05-08'
 ---
@@ -148,12 +169,3 @@ design changes.
 
 2.7 Production data is not copied into staging, analytics or a developer
 machine. Non-production environments use synthetic or tokenised data.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-05-20 | Security Committee | Initial version |
-| 1.2 | 2025-06-14 | Security Committee | Added container and IaC scanning |
-| 1.3 | 2025-11-03 | Security Committee | Secret rotation deadline set at 4 hours |
-| 1.4 | 2026-05-08 | Security Committee | Threat modelling made mandatory for payment flows |

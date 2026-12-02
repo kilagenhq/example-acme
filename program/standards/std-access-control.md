@@ -99,6 +99,22 @@ capabilities:
 - iam.mfa
 - iam.privileged-access-management
 - iam.single-sign-on
+history:
+- version: '2.0'
+  date: '2026-04-12'
+  change: 'Phishing-resistant MFA required; deprovisioning deadlines tightened'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-04-02'
+  change: 'Certification cadence split by CDE scope'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-03-15'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-04-12'
 next_review: '2027-04-12'
 ---
@@ -149,11 +165,3 @@ Entitlements not confirmed during a certification are removed.
 held permanently. Until the privileged access capability is in place, the
 compensating control is the quarterly certification in 1.5 and the alerting on
 administrative actions required by `std-logging-monitoring`.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-03-15 | Security Committee | Initial version |
-| 1.1 | 2025-04-02 | Security Committee | Certification cadence split by CDE scope |
-| 2.0 | 2026-04-12 | Security Committee | Phishing-resistant MFA required; deprovisioning deadlines tightened |

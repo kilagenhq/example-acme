@@ -24,6 +24,22 @@ related:
 approved_by:
 - role-security-committee
 version: '2.1'
+history:
+- version: '2.1'
+  date: '2026-02-10'
+  change: 'Added supplier principle; delegated detail to eight standards'
+  approved_by:
+  - role-security-committee
+- version: '2.0'
+  date: '2025-02-14'
+  change: 'Rewritten for PCI DSS v4.0 and the ISO 27001:2022 transition'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-03-01'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-02-10'
 next_review: '2027-02-10'
 ---
@@ -88,11 +104,3 @@ Deliberate breach of this policy is a disciplinary matter.
 ## Review
 
 Annually, and after any incident rated `critical`.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-03-01 | Security Committee | Initial version |
-| 2.0 | 2025-02-14 | Security Committee | Rewritten for PCI DSS v4.0 and the ISO 27001:2022 transition |
-| 2.1 | 2026-02-10 | Security Committee | Added supplier principle; delegated detail to eight standards |
