@@ -17,6 +17,8 @@ related:
 - std-incident-response
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#4
 requirements:
 - ref: '5.1'
   text: |

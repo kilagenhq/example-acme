@@ -17,6 +17,8 @@ related:
 - vnd-okta
 approved_by:
 - role-ciso
+implements:
+- pol-information-security#6
 requirements:
 - ref: '9.1'
   text: |

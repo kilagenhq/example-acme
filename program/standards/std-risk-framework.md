@@ -15,6 +15,8 @@ related:
 - pol-information-security
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#5
 requirements:
 - ref: '8.1'
   text: |

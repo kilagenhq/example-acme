@@ -19,6 +19,8 @@ related:
 - std-asset-management
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#3
 requirements:
 - ref: '6.1'
   text: |

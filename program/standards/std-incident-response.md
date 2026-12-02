@@ -18,6 +18,8 @@ related:
 - std-logging-monitoring
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#7
 requirements:
 - ref: '7.1'
   text: |

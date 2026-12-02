@@ -17,6 +17,8 @@ related:
 - std-vulnerability-management
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#1
 requirements:
 - ref: '2.1'
   text: |

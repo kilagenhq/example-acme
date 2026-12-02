@@ -24,6 +24,31 @@ related:
 approved_by:
 - role-security-committee
 version: '2.1'
+objectives:
+- ref: '1'
+  text: |
+    **Security is a condition of shipping, not a stage after it.** Controls are built into the development and deployment path rather than inspected at the end.
+- ref: '2'
+  text: |
+    **Least privilege, by default and on a timer.** Access is granted for a stated reason, at the lowest level that works, and is removed when the reason ends.
+- ref: '3'
+  text: |
+    **Cardholder data is minimised.** Acme does not store what it does not need, and what it must keep is encrypted and tokenised.
+- ref: '4'
+  text: |
+    **Everything of consequence is logged, and the log is trustworthy.** An event nobody can reconstruct afterwards is an event Acme cannot answer for.
+- ref: '5'
+  text: |
+    **Risk is owned, not admired.** Every risk has an owner, a treatment decision and a review date; acceptance is a decision made by a named role.
+- ref: '6'
+  text: |
+    **Suppliers are held to this policy.** A control Acme requires of itself is required of anyone processing its data.
+- ref: '7'
+  text: |
+    **Incidents are expected.** The measure is detection, containment and honesty about what happened, not their absence.
+- ref: '8'
+  text: |
+    **The program is written down and kept current.** This repository is the source of truth; anything not recorded here does not exist.
 history:
 - version: '2.1'
   date: '2026-02-10'
@@ -59,27 +84,6 @@ below.
 Everyone who works for Acme, including contractors, and every system that
 processes Acme, merchant or cardholder data, whether operated by Acme or by a
 supplier on its behalf.
-
-## Principles
-
-1. **Security is a condition of shipping, not a stage after it.** Controls are
-   built into the development and deployment path rather than inspected at the
-   end.
-2. **Least privilege, by default and on a timer.** Access is granted for a
-   stated reason, at the lowest level that works, and is removed when the
-   reason ends.
-3. **Cardholder data is minimised.** Acme does not store what it does not need,
-   and what it must keep is encrypted and tokenised.
-4. **Everything of consequence is logged, and the log is trustworthy.** An
-   event nobody can reconstruct afterwards is an event Acme cannot answer for.
-5. **Risk is owned, not admired.** Every risk has an owner, a treatment
-   decision and a review date; acceptance is a decision made by a named role.
-6. **Suppliers are held to this policy.** A control Acme requires of itself is
-   required of anyone processing its data.
-7. **Incidents are expected.** The measure is detection, containment and
-   honesty about what happened, not their absence.
-8. **The program is written down and kept current.** This repository is the
-   source of truth; anything not recorded here does not exist.
 
 ## Governance
 
