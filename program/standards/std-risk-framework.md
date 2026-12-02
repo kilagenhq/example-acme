@@ -30,7 +30,7 @@ requirements:
     - CC3.1
 - ref: '8.2'
   text: |
-    Risks are scored on the likelihood and impact scales below. Both are
+    Risks are scored on the likelihood and impact scales of this standard. Both are
     mandatory; an unscored risk is not a risk, it is a note.
   how_demonstrated: Likelihood and impact on every risk, recorded in the document’s own frontmatter.
   frameworks:
@@ -64,7 +64,7 @@ requirements:
     - CC4.1
 - ref: '8.5'
   text: |
-    Severity is the product of likelihood and impact read off the matrix below.
+    Severity is the product of likelihood and impact read off the criticality matrix of this standard.
     It is never set by hand, and CI rejects a risk whose severity does not match
     its own scores.
   how_demonstrated: CI validation of severity against the matrix, from the pipeline run on every pull request.

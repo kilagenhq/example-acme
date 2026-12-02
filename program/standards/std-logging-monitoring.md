@@ -126,12 +126,17 @@ requirements:
   frameworks:
     pci_dss_4_0_1:
     - '10.5'
-version: '1.2'
+version: '1.3'
 capabilities:
 - secops.alert-triage
 - secops.log-management
 - secops.siem
 history:
+- version: '1.3'
+  date: '2026-12-02'
+  change: 'Cardholder data environment logging added as 5.7'
+  approved_by:
+  - role-security-committee
 - version: '1.2'
   date: '2026-06-02'
   change: 'Administrative action alerting added as 5.6'
