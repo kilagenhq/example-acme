@@ -69,12 +69,7 @@ requirements:
 - ref: '7.5'
   text: The plan is exercised at least annually
   how_demonstrated: Report of the annual exercise, naming the scenario, who took part, what it found and what changed afterwards.
-  evidence:
-  - name: Incident response exercise 2026 — report and actions
-    url: https://drive.acme.example/security/ir/2026-05-tabletop-report.pdf
-    collected: '2026-05-19'
-    freshness: annually
-    collector: manual
+  evidence: [incident-response-exercise]
   frameworks:
     iso_27001:
     - A.5.24

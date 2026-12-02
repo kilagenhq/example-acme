@@ -59,12 +59,7 @@ requirements:
 - ref: '9.4'
   text: Critical and important suppliers are reassessed annually
   how_demonstrated: Reassessment tracker for critical and important suppliers, with the date each was last assessed and when it is next due.
-  evidence:
-  - name: Supplier reassessment tracker — 2026
-    url: https://drive.acme.example/security/tprm/2026-supplier-reassessment.csv
-    collected: '2026-06-30'
-    freshness: annually
-    collector: manual
+  evidence: [supplier-reassessment-tracker]
   frameworks:
     iso_27001:
     - A.5.22

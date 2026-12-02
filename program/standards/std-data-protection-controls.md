@@ -48,12 +48,7 @@ requirements:
 - ref: '6.3'
   text: All data at rest is encrypted, and cardholder data is tokenised
   how_demonstrated: Encryption-at-rest settings for every store holding cardholder or personal data, and the tokenisation vault attestation.
-  evidence:
-  - name: Encryption at rest — settings export and vault attestation
-    url: https://drive.acme.example/security/data/2026-H2-encryption-at-rest.pdf
-    collected: '2026-07-01'
-    freshness: semi-annually
-    collector: manual
+  evidence: [encryption-at-rest]
   frameworks:
     iso_27001:
     - A.8.24

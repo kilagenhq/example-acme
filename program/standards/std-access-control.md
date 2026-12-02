@@ -21,12 +21,7 @@ requirements:
 - ref: '1.1'
   text: Every person has a unique account; shared credentials are prohibited
   how_demonstrated: Quarterly export of every account from the identity provider, reconciled against the HR record by the IT Manager.
-  evidence:
-  - name: Account inventory Q3 2026 — Okta export
-    url: https://drive.acme.example/security/access/2026-Q3-account-inventory.csv
-    collected: '2026-09-01'
-    freshness: quarterly
-    collector: manual
+  evidence: [account-inventory]
   frameworks:
     iso_27001:
     - A.5.16
@@ -41,12 +36,7 @@ requirements:
 - ref: '1.2'
   text: Phishing-resistant MFA on all workforce authentication
   how_demonstrated: Authenticator enrolment report from the identity provider, showing the factor type held by each account.
-  evidence:
-  - name: MFA enrolment report — September 2026
-    url: https://drive.acme.example/security/access/2026-09-mfa-enrolment.csv
-    collected: '2026-09-10'
-    freshness: quarterly
-    collector: quarter-end
+  evidence: [mfa-enrolment-report]
   frameworks:
     iso_27001:
     - A.8.5
@@ -82,16 +72,7 @@ requirements:
 - ref: '1.5'
   text: Entitlements are certified by the system owner on a defined cycle
   how_demonstrated: Quarterly access review campaign, signed off per system by its named owner.
-  evidence:
-  - name: Access review Q3 2026 — signed campaign report
-    url: https://drive.acme.example/security/access/2026-Q3-access-review.pdf
-    collected: '2026-09-08'
-    freshness: quarterly
-    collector: okta-access-review
-  - name: Access review Q2 2026 — signed campaign report
-    url: https://drive.acme.example/security/access/2026-Q2-access-review.pdf
-    collected: '2026-06-30'
-    freshness: quarterly
+  evidence: [access-review]
   frameworks:
     iso_27001:
     - A.5.18
@@ -106,12 +87,7 @@ requirements:
 - ref: '1.6'
   text: Administrative access is time-bound and approved
   how_demonstrated: Export of standing and time-bound administrative grants from the privileged access tool, with the approval on each.
-  evidence:
-  - name: Privileged access grants Q2 2026
-    url: https://drive.acme.example/security/access/2026-Q2-privileged-grants.csv
-    collected: '2026-06-22'
-    freshness: quarterly
-    collector: manual
+  evidence: [privileged-access-grants]
   frameworks:
     iso_27017:
     - CLD.12.1.5

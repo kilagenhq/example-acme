@@ -1,0 +1,116 @@
+# The evidence catalog: each piece of evidence, declared once.
+# A requirement points at an entry by its id.
+evidence:
+  - id: account-inventory
+    name: Account inventory — identity provider export
+    freshness: quarterly
+    owner: role-it-manager
+    collector: manual
+    url: https://drive.acme.example/security/evidence/account-inventory
+  - id: mfa-enrolment-report
+    name: MFA enrolment report
+    freshness: quarterly
+    owner: role-it-manager
+    collector: quarter-end
+    url: https://drive.acme.example/security/evidence/mfa-enrolment-report
+  - id: access-review
+    name: Access review — signed campaign report
+    freshness: quarterly
+    owner: role-it-manager
+    collector: okta-access-review
+    url: https://drive.acme.example/security/evidence/access-review
+  - id: privileged-access-grants
+    name: Privileged access grants
+    freshness: quarterly
+    owner: role-it-manager
+    collector: manual
+    url: https://drive.acme.example/security/evidence/privileged-access-grants
+  - id: inventory-reconciliation
+    name: Inventory reconciliation
+    freshness: annually
+    owner: role-it-manager
+    collector: manual
+    url: https://drive.acme.example/security/evidence/inventory-reconciliation
+  - id: inventory-confirmation
+    name: Inventory confirmation — signed by owner
+    freshness: annually
+    owner: role-it-manager
+    url: https://drive.acme.example/security/evidence/inventory-confirmation
+  - id: encryption-at-rest
+    name: Encryption at rest — settings export and vault attestation
+    freshness: semi-annually
+    owner: role-security-eng
+    collector: manual
+    url: https://drive.acme.example/security/evidence/encryption-at-rest
+  - id: incident-response-exercise
+    name: Incident response exercise — report and actions
+    freshness: annually
+    owner: role-ciso
+    collector: manual
+    url: https://drive.acme.example/security/evidence/incident-response-exercise
+  - id: log-source-coverage
+    name: Log source coverage
+    freshness: quarterly
+    owner: role-secops-analyst
+    collector: quarter-end
+    url: https://drive.acme.example/security/evidence/log-source-coverage
+  - id: alert-acknowledgement-times
+    name: Alert acknowledgement times by severity
+    freshness: monthly
+    owner: role-secops-analyst
+    collector: manual
+    url: https://drive.acme.example/security/evidence/alert-acknowledgement-times
+  - id: security-committee-minutes
+    name: Security committee minutes
+    freshness: quarterly
+    owner: role-ciso
+    collector: quarter-end
+    url: https://drive.acme.example/security/evidence/security-committee-minutes
+  - id: branch-protection-settings
+    name: Branch protection settings — all repositories
+    freshness: semi-annually
+    owner: role-appsec-eng
+    collector: manual
+    url: https://drive.acme.example/security/evidence/branch-protection-settings
+  - id: sast-gate
+    name: SAST gate configuration and blocking run
+    freshness: quarterly
+    owner: role-appsec-eng
+    collector: quarter-end
+    url: https://drive.acme.example/security/evidence/sast-gate
+  - id: dependency-findings
+    name: Dependency findings
+    freshness: monthly
+    owner: role-appsec-eng
+    collector: manual
+    url: https://drive.acme.example/security/evidence/dependency-findings
+  - id: secret-scanning
+    name: Secret scanning configuration and rotation log
+    freshness: semi-annually
+    owner: role-appsec-eng
+    collector: manual
+    url: https://drive.acme.example/security/evidence/secret-scanning
+  - id: supplier-reassessment-tracker
+    name: Supplier reassessment tracker
+    freshness: annually
+    owner: role-grc-analyst
+    collector: manual
+    url: https://drive.acme.example/security/evidence/supplier-reassessment-tracker
+  - id: penetration-test
+    name: Penetration test report
+    freshness: annually
+    owner: role-ciso
+    collector: manual
+    url: https://drive.acme.example/security/evidence/penetration-test
+  - id: vulnerability-scans
+    name: Vulnerability scans — internal and external
+    freshness: quarterly
+    owner: role-ciso
+    collector: manual
+    url: https://drive.acme.example/security/evidence/vulnerability-scans
+  - id: vulnerability-disclosure-policy
+    name: Vulnerability disclosure policy, as published
+    freshness: annually
+    owner: role-ciso
+    collector: manual
+    url: https://drive.acme.example/security/evidence/vulnerability-disclosure-policy

@@ -23,12 +23,7 @@ requirements:
 - ref: '4.1'
   text: Every system in use is recorded in the inventory
   how_demonstrated: Reconciliation of the inventory against the cloud accounts and the endpoint agent, with the unmatched list.
-  evidence:
-  - name: Inventory reconciliation — September 2026
-    url: https://drive.acme.example/security/assets/2026-09-inventory-reconciliation.csv
-    collected: '2026-09-05'
-    freshness: annually
-    collector: manual
+  evidence: [inventory-reconciliation]
   frameworks:
     iso_27001:
     - A.5.9
@@ -69,11 +64,7 @@ requirements:
 - ref: '4.5'
   text: Inventory records are confirmed at least annually
   how_demonstrated: Annual confirmation campaign, in which each owner signs that their records are still correct.
-  evidence:
-  - name: Inventory confirmation 2025 — signed by owner
-    url: https://drive.acme.example/security/assets/2025-inventory-confirmation.pdf
-    collected: '2025-09-12'
-    freshness: annually
+  evidence: [inventory-confirmation]
 version: '1.1'
 capabilities:
 - data-security.data-classification

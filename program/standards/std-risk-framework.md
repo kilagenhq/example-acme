@@ -44,12 +44,7 @@ requirements:
 - ref: '8.4'
   text: The register is reviewed quarterly by the security committee
   how_demonstrated: Minutes of the quarterly security committee, showing the register as reviewed and the decisions taken.
-  evidence:
-  - name: Security committee minutes — Q3 2026
-    url: https://drive.acme.example/security/grc/2026-Q3-committee-minutes.pdf
-    collected: '2026-08-20'
-    freshness: quarterly
-    collector: quarter-end
+  evidence: [security-committee-minutes]
   frameworks:
     nist_csf:
     - GV.OV

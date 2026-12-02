@@ -21,12 +21,7 @@ requirements:
 - ref: '2.1'
   text: Every change is reviewed by someone other than its author
   how_demonstrated: Branch protection settings exported from the forge, showing review required on every protected branch.
-  evidence:
-  - name: Branch protection settings — all repositories
-    url: https://drive.acme.example/security/appsec/2026-08-branch-protection.json
-    collected: '2026-08-14'
-    freshness: semi-annually
-    collector: manual
+  evidence: [branch-protection-settings]
   frameworks:
     iso_27001:
     - A.8.28
@@ -38,12 +33,7 @@ requirements:
 - ref: '2.2'
   text: Static analysis runs on every pull request and blocks on high findings
   how_demonstrated: Pipeline configuration showing the static analysis gate, with a sample run that blocked on a high finding.
-  evidence:
-  - name: SAST gate configuration and blocking run
-    url: https://drive.acme.example/security/appsec/2026-09-sast-gate.pdf
-    collected: '2026-09-02'
-    freshness: quarterly
-    collector: quarter-end
+  evidence: [sast-gate]
   frameworks:
     iso_27001:
     - A.8.28
@@ -54,12 +44,7 @@ requirements:
 - ref: '2.3'
   text: Dependencies are scanned continuously and patched within the deadlines
   how_demonstrated: Dependency scanner report listing open findings by severity against the remediation deadlines.
-  evidence:
-  - name: Dependency findings — September 2026
-    url: https://drive.acme.example/security/appsec/2026-09-dependency-findings.csv
-    collected: '2026-09-15'
-    freshness: monthly
-    collector: manual
+  evidence: [dependency-findings]
   frameworks:
     iso_27001:
     - A.8.8
@@ -70,12 +55,7 @@ requirements:
 - ref: '2.4'
   text: Secrets are never committed; a leaked secret is rotated within 4 hours
   how_demonstrated: Secret scanning configuration, and the rotation record for every secret it has caught.
-  evidence:
-  - name: Secret scanning configuration and rotation log
-    url: https://drive.acme.example/security/appsec/2026-09-secret-scanning.pdf
-    collected: '2026-09-01'
-    freshness: semi-annually
-    collector: manual
+  evidence: [secret-scanning]
   frameworks:
     iso_27001:
     - A.5.17

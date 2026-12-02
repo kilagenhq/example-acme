@@ -8,19 +8,21 @@ the date exists to prevent.
 So this returns the end of the last completed quarter. It is the whole of the
 integration: no credentials, no API, nothing that can fail on a Monday morning.
 The artefact itself is produced by whatever produces it and lives where Acme
-keeps such things; what is recorded here is the pointer and the honest date.
+keeps such things; what is recorded here is the honest date.
 
 Written for this program rather than shipped, which is the point: a collector
 in `collectors/` beside `program/` wins over one of the same name in the
 framework, so a program can correct or replace any shipped behaviour without
 forking the package.
 
+    # program/model/evidence.yml
     evidence:
-      - name: Security committee minutes — Q3 2026
-        url: https://drive.acme.example/security/grc/2026-Q3-committee-minutes.pdf
-        collected: '2026-08-20'
+      - id: security-committee-minutes
+        name: Security committee minutes
         freshness: quarterly
+        owner: role-ciso
         collector: quarter-end
+        url: https://drive.acme.example/security/evidence/security-committee-minutes
 """
 
 from __future__ import annotations
@@ -41,5 +43,5 @@ def collect(config: dict) -> dict:
     if not isinstance(url, str) or not url.startswith(("http://", "https://")):
         raise ValueError(
             "quarter-end records when an artefact was produced, not where it is: "
-            "the entry needs the url of the report somebody filed")
+            "the entry needs the url of the folder where it is filed")
     return {"url": url, "collected": _last_quarter_end(date.today()).isoformat()}

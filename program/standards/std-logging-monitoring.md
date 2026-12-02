@@ -21,12 +21,7 @@ requirements:
 - ref: '5.1'
   text: Defined log sources are collected centrally
   how_demonstrated: Coverage report from the platform, showing every defined source, when it last delivered, and what is missing.
-  evidence:
-  - name: Log source coverage — Q3 2026
-    url: https://drive.acme.example/security/secops/2026-Q3-log-coverage.pdf
-    collected: '2026-08-31'
-    freshness: quarterly
-    collector: quarter-end
+  evidence: [log-source-coverage]
   frameworks:
     iso_27001:
     - A.8.15
@@ -61,12 +56,7 @@ requirements:
 - ref: '5.4'
   text: Alerts reach a human within the times set by severity
   how_demonstrated: Time from alert raised to human acknowledgement, by severity, from the on-call tool.
-  evidence:
-  - name: Alert acknowledgement times by severity
-    url: https://drive.acme.example/security/secops/alert-acknowledgement.pdf
-    collected: '2026-09-01'
-    freshness: monthly
-    collector: manual
+  evidence: [alert-acknowledgement-times]
   frameworks:
     iso_27001:
     - A.8.16

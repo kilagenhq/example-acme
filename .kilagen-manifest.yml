@@ -1,11 +1,11 @@
 kilagen_version: 0.1.0
-schema_version: 3
+schema_version: 4
 deployment: github
 agent: claude
 files:
   .claude/skills/draft-document/SKILL.md:
     version: 0.1.0
-    sha256: f02c651f97936204f7bf113ff1d398997b33cc97ffde7e0ac50a3213cea216ad
+    sha256: b1e4d79bc8561ee3143e32e5d65c84c7f0cab860f05d4daf7388cf88b0d660af
   .codespellrc:
     version: 0.1.0
     sha256: 8276c66a0ff597ec10be86d3d517940bf84127219496bcf9d56336b3f5c241eb
