@@ -131,39 +131,3 @@ invented at the time.
 
 Any event that compromises, or plausibly compromises, the confidentiality,
 integrity or availability of Acme, merchant or cardholder data.
-
-## Requirements
-
-### Preparation
-
-7.1 A documented incident response plan names the incident commander, the
-communications lead, the technical lead and the legal contact, and states the
-decision points at which each is engaged.
-
-7.2 Incidents are classified using the severity scale in `std-risk-framework`.
-Classification is provisional at declaration and revisited as facts arrive;
-under-classification is corrected upward without ceremony.
-
-| Severity | Example | Commander | Notification |
-|---|---|---|---|
-| Critical | Cardholder data confirmed exposed | CTO | Schemes, supervisory authority, merchants |
-| High | Workforce account compromise with production access | CISO | Merchants if affected |
-| Medium | Contained malware on a single endpoint | Analyst | Internal only |
-| Low | Phishing email reported, no click | Analyst | Internal only |
-
-### Response
-
-7.3 Notification obligations are met within their deadlines: 72 hours to the
-supervisory authority for a personal data breach, and immediately to the card
-schemes on suspected cardholder data compromise. The clock starts at awareness,
-not at confirmation.
-
-### Learning
-
-7.4 Every incident rated `high` or above gets a written postmortem recorded as
-an `inc-*` document, blameless in tone, with actions tracked to closure in the
-tracker. The document is immutable once published.
-
-7.5 The plan is exercised at least annually. The exercise must include the
-executive and legal participants, not only the security team — an exercise that
-only tests the people who wrote the plan tests nothing.

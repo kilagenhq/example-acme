@@ -154,39 +154,3 @@ of a change before it reaches production.
 
 All application and infrastructure repositories, all environments, and every
 engineer including contractors.
-
-## Requirements
-
-### Review
-
-2.1 Every change is reviewed and approved by someone other than its author
-before merge. Changes to the cardholder data environment require two approvals,
-one from the platform team.
-
-### Scanning gates
-
-2.2 Static analysis runs on every pull request. High and critical findings
-block the merge; medium and below are triaged within the sprint. Suppressions
-require a reason and an expiry date.
-
-2.3 Dependencies are scanned continuously and patched within the deadlines in
-`std-vulnerability-management`. A dependency with no upstream fix is escalated
-as a gap, not silently accepted.
-
-2.4 Credentials, keys and tokens are never committed. Push protection is
-enabled on all repositories; a secret that reaches a remote is treated as
-compromised and rotated within 4 hours, following `rb-rotate-leaked-secret`.
-
-2.5 Container images are scanned before publication and fail the build on
-critical findings. Infrastructure-as-code is scanned on every pull request;
-findings are advisory until the platform baseline is agreed, and that gap is
-tracked.
-
-### Design
-
-2.6 A new service, or a change to a payment flow, is threat modelled before
-implementation. The model is recorded as a `TM-*` document and reviewed when the
-design changes.
-
-2.7 Production data is not copied into staging, analytics or a developer
-machine. Non-production environments use synthetic or tokenised data.

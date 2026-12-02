@@ -104,30 +104,6 @@ All information security risks recorded as `rsk-*`. The same severity scale is
 inherited by gaps, threats, vendor tiers and incidents, so that a `high` means
 the same thing wherever it appears in this repository.
 
-## Requirements
-
-### Register
-
-8.1 Every information security risk is recorded in `program/risks/` with a named
-owner, a risk category from `risk-taxonomy.yml`, and at least one root cause.
-
-8.2 Risks are scored on the likelihood and impact scales below. Both are
-mandatory; an unscored risk is not a risk, it is a note.
-
-### Treatment
-
-8.3 Every risk carries a treatment decision — `mitigate`, `avoid`, `transfer`
-or `accept`. Acceptance of a `high` or `critical` risk is made by the CTO;
-`medium` and below by the CISO. The decision is recorded on the risk, not in a
-meeting note.
-
-8.4 The register is reviewed by the security committee quarterly, and any risk
-whose score has changed is re-scored at that review.
-
-8.5 Severity is the product of likelihood and impact read off the matrix below.
-It is never set by hand, and CI rejects a risk whose severity does not match
-its own scores.
-
 ## Likelihood scale
 
 | Level | Name | Meaning |

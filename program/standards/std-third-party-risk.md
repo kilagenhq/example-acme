@@ -124,32 +124,3 @@ committee when the remaining suppliers have been tiered, which is the
 
 Every supplier processing Acme, merchant or cardholder data, or holding
 privileged access to an Acme system.
-
-## Requirements
-
-### Tiering
-
-9.1 Every supplier carries a `tier` on its vendor profile, set by the data it
-holds and the access it has. The three values are the ones the schema allows,
-so a tier that is not one of them cannot be written:
-
-| Tier | Definition | Examples |
-|---|---|---|
-| `critical` | Holds cardholder data, or privileged access to production | Cloud provider, identity provider |
-| `important` | Holds personal data, or access to production without privilege | Endpoint agent, SIEM |
-| `standard` | Holds internal data only, or none | Ticketing, messaging, marketing tooling |
-
-### Assessment
-
-9.2 A security review is completed before the supplier receives any data.
-`critical` and `important` suppliers require an independent attestation — a
-current SOC 2 Type II report or ISO 27001 certificate — reviewed rather than
-merely filed.
-
-9.3 Contracts with `critical` and `important` suppliers include security
-requirements, a breach notification deadline no longer than 48 hours, a right
-to audit, and a data return and deletion clause on termination.
-
-9.4 `critical` and `important` suppliers are reassessed annually, and on any
-change to the data they process, their subprocessors, or their attestation
-status.

@@ -112,33 +112,3 @@ the list; a system that is not on the list has no controls at all.
 
 All systems processing Acme, merchant or cardholder data, whether operated by
 Acme or by a supplier, and all data assets they process.
-
-## Requirements
-
-### Inventory
-
-4.1 Every system in use is named in `program/model/systems.yml`, and every
-document that touches it names it in `systems:`. A system nobody can name there
-is not approved for use. The record itself — what it runs on, who pays for it,
-when it was last patched — stays in the estate, at the end of that entry's URL.
-
-4.2 Every system has a named owner and a second owner in the estate's
-inventory, both recorded as roles rather than people. The second owner exists
-so that ownership survives a holiday and a resignation.
-
-4.3 Systems in the cardholder data environment, and any system rated `high` or
-above, carry criticality, CIA ratings and recovery objectives in that same
-inventory. This repository does not mirror them: a copy taken once is a number
-nobody re-checks.
-
-### Data
-
-4.4 Data assets are inventoried as `da-*` documents, classified under
-`pol-data-protection`, and linked from the systems that process them. A system
-holding restricted data without a corresponding data asset is a gap.
-
-### Maintenance
-
-4.5 Inventory records are confirmed at least annually by their owner. The
-review date on the document is the evidence; an overdue record is reported by
-CI every week.

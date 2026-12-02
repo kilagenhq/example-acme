@@ -151,37 +151,3 @@ may hold it, how it is proven, how long it lasts and how it is taken away.
 All Acme systems and all workforce identities, including contractors. Merchant
 and cardholder authentication to Acme's products is governed by the product's
 own design and by `std-data-protection-controls`, not by this standard.
-
-## Requirements
-
-### Identity
-
-1.1 Every person accessing an Acme system does so under an account identifying
-them individually. Shared credentials are prohibited; where a supplier offers
-no per-user model, the credential is held in the managed vault and its use is
-recorded.
-
-1.2 All workforce authentication requires a second factor. Phishing-resistant
-factors are mandatory for administrative accounts and for any account with
-access to the cardholder data environment.
-
-1.3 Applications added to the estate authenticate against the identity provider
-over SAML or OIDC. An application that cannot is either replaced or covered by
-an approved exception with compensating controls.
-
-### Lifecycle
-
-1.4 Accounts are provisioned from the HR record on hire, adjusted on role
-change and disabled on departure. Disablement completes within 24 hours of the
-leaving date and within 4 hours where the departure is involuntary.
-
-1.5 System owners certify who holds access to their system and at what level:
-quarterly for systems in the cardholder data environment, annually elsewhere.
-Entitlements not confirmed during a certification are removed.
-
-### Privilege
-
-1.6 Administrative rights are requested, approved and time-bound rather than
-held permanently. Until the privileged access capability is in place, the
-compensating control is the quarterly certification in 1.5 and the alerting on
-administrative actions required by `std-logging-monitoring`.
