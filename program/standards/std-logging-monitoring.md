@@ -107,6 +107,7 @@ requirements:
   how_demonstrated: Alert rules on administrative events, from elastic-siem.
 - ref: '5.7'
   title: Cardholder data environment
+  scope: cde
 - ref: '5.7.1'
   text: |
     Security events, and the logs of every system component in the cardholder

@@ -1,0 +1,10 @@
+# Where a requirement applies, when it does not apply everywhere.
+#
+# A standard holds the general requirements of its topic and those that bind
+# only part of the estate. `scope:` on a requirement or a heading names that
+# part, from this list; a heading's scope covers what is numbered under it.
+
+scopes:
+- id: cde
+  name: Cardholder data environment
+  description: The systems that store, process or transmit cardholder data, and those that can affect their security.
