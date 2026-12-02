@@ -117,7 +117,7 @@ requirements:
   how_demonstrated: Daily review record in the SIEM, signed off by the SecOps analyst on duty.
   frameworks:
     pci_dss_4_0_1:
-    - '10'
+    - '10.4'
 - ref: '5.7.2'
   text: |
     Audit logs of the cardholder data environment are kept for at least twelve
@@ -125,7 +125,7 @@ requirements:
   how_demonstrated: Retention configuration of the cardholder data environment's log indices, from elastic-siem.
   frameworks:
     pci_dss_4_0_1:
-    - '10'
+    - '10.5'
 version: '1.2'
 capabilities:
 - secops.alert-triage
