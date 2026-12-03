@@ -5,7 +5,7 @@ agent: claude
 files:
   .claude/skills/draft-document/SKILL.md:
     version: 0.1.0
-    sha256: 423df89de6412e7f2ad3eff41ac520699ba8e5174ae36f3c4a0dfd93638b438a
+    sha256: 1e7c73b7d3dc7ffaf31215d4cc039ba63ffe3ee6d2cc3bbe5327c44d93302340
   .codespellrc:
     version: 0.1.0
     sha256: 8276c66a0ff597ec10be86d3d517940bf84127219496bcf9d56336b3f5c241eb

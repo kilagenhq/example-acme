@@ -109,6 +109,14 @@ requirements:
   how_demonstrated: Alert rules on administrative events, from elastic-siem.
 - ref: '5.7'
   title: Cardholder data environment
+  text: |
+    Every system component in the cardholder data environment sends its audit
+    logs to the central platform, and a component that stops sending them is
+    an alert.
+  how_demonstrated: Source coverage report filtered to the cardholder data environment, from elastic-siem.
+  frameworks:
+    pci_dss_4_0_1:
+    - '10.2'
   scope: cde
 - ref: '5.7.1'
   text: |
