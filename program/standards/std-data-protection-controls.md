@@ -52,7 +52,7 @@ requirements:
     iso_27001:
     - A.8.24
     pci_dss_4_0_1:
-    - '4'
+    - '4.2'
     soc2:
     - C1.1
     nist_csf:
@@ -70,7 +70,7 @@ requirements:
     iso_27001:
     - A.8.24
     pci_dss_4_0_1:
-    - '3'
+    - '3.5'
     nist_csf:
     - PR.DS
 - ref: '6.4'
@@ -83,7 +83,8 @@ requirements:
     iso_27001:
     - A.8.24
     pci_dss_4_0_1:
-    - '3'
+    - '3.6'
+    - '3.7'
     nist_csf:
     - PR.DS
 - ref: '6.5'
@@ -97,7 +98,7 @@ requirements:
     iso_27001:
     - A.8.10
     pci_dss_4_0_1:
-    - '3'
+    - '3.2'
     soc2:
     - C1.2
     iso_27017:

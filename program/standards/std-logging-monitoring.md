@@ -37,7 +37,7 @@ requirements:
     iso_27001:
     - A.8.15
     pci_dss_4_0_1:
-    - '10'
+    - '10.2'
     soc2:
     - CC7.2
     nist_csf:
@@ -55,7 +55,7 @@ requirements:
     iso_27001:
     - A.8.15
     pci_dss_4_0_1:
-    - '10'
+    - '10.5'
     nist_csf:
     - PR.PS
 - ref: '5.3'
@@ -68,7 +68,7 @@ requirements:
     iso_27001:
     - A.8.15
     pci_dss_4_0_1:
-    - '10'
+    - '10.3'
     soc2:
     - CC7.2
 - ref: '5.4'
@@ -101,7 +101,7 @@ requirements:
     iso_27001:
     - A.8.17
     pci_dss_4_0_1:
-    - '10'
+    - '10.6'
 - ref: '5.6'
   text: |
     Administrative actions on the identity provider, the key management service

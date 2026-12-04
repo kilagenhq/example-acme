@@ -32,7 +32,7 @@ requirements:
     iso_27001:
     - A.5.16
     pci_dss_4_0_1:
-    - '8'
+    - '8.2'
     soc2:
     - CC6.1
     nist_csf:
@@ -50,7 +50,7 @@ requirements:
     iso_27001:
     - A.8.5
     pci_dss_4_0_1:
-    - '8'
+    - '8.4'
     soc2:
     - CC6.1
     nist_csf:
@@ -77,7 +77,7 @@ requirements:
     - A.5.11
     - A.6.5
     pci_dss_4_0_1:
-    - '7'
+    - '7.2'
     soc2:
     - CC6.2
     nist_csf:
@@ -95,7 +95,7 @@ requirements:
     iso_27001:
     - A.5.18
     pci_dss_4_0_1:
-    - '7'
+    - '7.2'
     soc2:
     - CC6.3
     nist_csf:

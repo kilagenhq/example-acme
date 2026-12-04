@@ -46,7 +46,7 @@ requirements:
     iso_27001:
     - A.8.28
     pci_dss_4_0_1:
-    - '6'
+    - '6.2'
     nist_csf:
     - PR.PS
 - ref: '2.3'
@@ -60,7 +60,7 @@ requirements:
     iso_27001:
     - A.8.8
     pci_dss_4_0_1:
-    - '6'
+    - '6.3'
     nist_csf:
     - PR.PS
 - ref: '2.4'
@@ -74,7 +74,7 @@ requirements:
     iso_27001:
     - A.5.17
     pci_dss_4_0_1:
-    - '6'
+    - '6.2'
     nist_csf:
     - PR.DS
 - ref: '2.5'
@@ -88,7 +88,7 @@ requirements:
     iso_27001:
     - A.8.9
     pci_dss_4_0_1:
-    - '6'
+    - '6.3'
     iso_27017:
     - CLD.9.5.2
 - ref: '2.6'
@@ -111,7 +111,7 @@ requirements:
     iso_27001:
     - A.8.33
     pci_dss_4_0_1:
-    - '6'
+    - '6.5'
 version: '1.4'
 capabilities:
 - appsec.container-scanning
