@@ -15,9 +15,13 @@ related:
 - pol-information-security
 approved_by:
 - role-security-committee
+implements:
+- pol-information-security#5
 requirements:
 - ref: '8.1'
-  text: Every information security risk is recorded in the register with an owner
+  text: |
+    Every information security risk is recorded in `program/risks/` with a named
+    owner, a risk category from `risk-taxonomy.yml`, and at least one root cause.
   how_demonstrated: The risk register itself, from program/risks/.
   frameworks:
     nist_csf:
@@ -25,7 +29,9 @@ requirements:
     soc2:
     - CC3.1
 - ref: '8.2'
-  text: Risks are scored on the common likelihood and impact scales
+  text: |
+    Risks are scored on the likelihood and impact scales of this standard. Both are
+    mandatory; an unscored risk is not a risk, it is a note.
   how_demonstrated: Likelihood and impact on every risk, recorded in the document’s own frontmatter.
   frameworks:
     nist_csf:
@@ -33,7 +39,11 @@ requirements:
     soc2:
     - CC3.2
 - ref: '8.3'
-  text: Treatment is decided and acceptance is made by the authorised role
+  text: |
+    Every risk carries a treatment decision — `mitigate`, `avoid`, `transfer`
+    or `accept`. Acceptance of a `high` or `critical` risk is made by the CTO;
+    `medium` and below by the CISO. The decision is recorded on the risk, not in a
+    meeting note.
   how_demonstrated: Treatment and owner on every risk, recorded in the document’s own frontmatter.
   frameworks:
     nist_csf:
@@ -42,26 +52,42 @@ requirements:
     - CC3.4
     - CC9.1
 - ref: '8.4'
-  text: The register is reviewed quarterly by the security committee
+  text: |
+    The register is reviewed by the security committee quarterly, and any risk
+    whose score has changed is re-scored at that review.
   how_demonstrated: Minutes of the quarterly security committee, showing the register as reviewed and the decisions taken.
-  evidence:
-  - name: Security committee minutes — Q3 2026
-    url: https://drive.acme.example/security/grc/2026-Q3-committee-minutes.pdf
-    collected: '2026-08-20'
-    freshness: quarterly
-    collector: quarter-end
+  evidence: [security-committee-minutes]
   frameworks:
     nist_csf:
     - GV.OV
     soc2:
     - CC4.1
 - ref: '8.5'
-  text: Severity is derived from the matrix and never set by hand
+  text: |
+    Severity is the product of likelihood and impact read off the criticality matrix of this standard.
+    It is never set by hand, and CI rejects a risk whose severity does not match
+    its own scores.
   how_demonstrated: CI validation of severity against the matrix, from the pipeline run on every pull request.
 version: '1.2'
 capabilities:
 - grc.compliance-management
 - grc.risk-management
+history:
+- version: '1.2'
+  date: '2026-02-20'
+  change: 'Severity derived from the matrix and enforced in CI'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-05-30'
+  change: 'Added control effectiveness vocabulary'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-04-18'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-02-20'
 next_review: '2027-02-20'
 ---
@@ -79,30 +105,6 @@ defended.
 All information security risks recorded as `rsk-*`. The same severity scale is
 inherited by gaps, threats, vendor tiers and incidents, so that a `high` means
 the same thing wherever it appears in this repository.
-
-## Requirements
-
-### Register
-
-8.1 Every information security risk is recorded in `program/risks/` with a named
-owner, a risk category from `risk-taxonomy.yml`, and at least one root cause.
-
-8.2 Risks are scored on the likelihood and impact scales below. Both are
-mandatory; an unscored risk is not a risk, it is a note.
-
-### Treatment
-
-8.3 Every risk carries a treatment decision — `mitigate`, `avoid`, `transfer`
-or `accept`. Acceptance of a `high` or `critical` risk is made by the CTO;
-`medium` and below by the CISO. The decision is recorded on the risk, not in a
-meeting note.
-
-8.4 The register is reviewed by the security committee quarterly, and any risk
-whose score has changed is re-scored at that review.
-
-8.5 Severity is the product of likelihood and impact read off the matrix below.
-It is never set by hand, and CI rejects a risk whose severity does not match
-its own scores.
 
 ## Likelihood scale
 
@@ -143,11 +145,3 @@ Recorded on each risk to explain the distance between inherent and residual
 exposure: `fully`, `substantially`, `partially`, `largely-ineffective`, `none`,
 `not-evaluated`. A control claimed as `fully` effective needs evidence; the
 default for anything untested is `not-evaluated`.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-04-18 | Security Committee | Initial version |
-| 1.1 | 2025-05-30 | Security Committee | Added control effectiveness vocabulary |
-| 1.2 | 2026-02-20 | Security Committee | Severity derived from the matrix and enforced in CI |

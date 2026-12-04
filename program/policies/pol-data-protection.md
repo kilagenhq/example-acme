@@ -20,6 +20,27 @@ related:
 approved_by:
 - role-security-committee
 version: '1.3'
+history:
+- version: '1.3'
+  date: '2026-03-05'
+  change: 'Aligned with PCI DSS v4.0 tokenisation requirements'
+  approved_by:
+  - role-security-committee
+- version: '1.2'
+  date: '2025-09-02'
+  change: 'Retention justification made mandatory per asset'
+  approved_by:
+  - role-security-committee
+- version: '1.1'
+  date: '2025-01-20'
+  change: 'Added the non-production data principle'
+  approved_by:
+  - role-security-committee
+- version: '1.0'
+  date: '2024-06-11'
+  change: 'Initial version'
+  approved_by:
+  - role-security-committee
 last_reviewed: '2026-03-05'
 next_review: '2027-03-05'
 ---
@@ -78,12 +99,3 @@ applies.
 
 Annually, and on any material change to what Acme collects or where it is
 processed.
-
-## Revision History
-
-| Version | Date | Approved by | Change |
-|---|---|---|---|
-| 1.0 | 2024-06-11 | Security Committee | Initial version |
-| 1.1 | 2025-01-20 | Security Committee | Added the non-production data principle |
-| 1.2 | 2025-09-02 | Security Committee | Retention justification made mandatory per asset |
-| 1.3 | 2026-03-05 | Security Committee | Aligned with PCI DSS v4.0 tokenisation requirements |

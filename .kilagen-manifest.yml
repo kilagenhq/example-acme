@@ -1,20 +1,20 @@
 kilagen_version: 0.1.0
-schema_version: 3
+schema_version: 4
 deployment: github
 agent: claude
 files:
   .claude/skills/draft-document/SKILL.md:
     version: 0.1.0
-    sha256: f02c651f97936204f7bf113ff1d398997b33cc97ffde7e0ac50a3213cea216ad
+    sha256: 1e7c73b7d3dc7ffaf31215d4cc039ba63ffe3ee6d2cc3bbe5327c44d93302340
   .codespellrc:
     version: 0.1.0
     sha256: 8276c66a0ff597ec10be86d3d517940bf84127219496bcf9d56336b3f5c241eb
   .github/workflows/kilagen-link-check.yml:
     version: 0.1.0
-    sha256: ba25500acfe2c80ae8d09f766c36a595bf5b844c04ff66c67e60b10f6373569f
+    sha256: 5871a9e447ffccb6288e544e992c099f10d67a9fca5faaba6480edd25f07016e
   .github/workflows/kilagen-lint.yml:
     version: 0.1.0
-    sha256: 34610c4a4ec140fcf6ca278509d4070a01be21cb2b84f9fa30d8bb219b486d80
+    sha256: ed4a52fb26b3f75c0d50707b7804bb95e889cfa3659c5e3ab7edd1f45e319011
   .github/workflows/kilagen-pages.yml:
     version: 0.1.0
     sha256: 58f87b7b792bf34b188ec8305de77ce8214c661a4db9a0e3001503fc049df49d

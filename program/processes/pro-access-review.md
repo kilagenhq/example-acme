@@ -8,6 +8,9 @@ description: 'How Acme runs the periodic certification of who holds access to wh
   '
 status: active
 owner: role-grc-analyst
+version: '1.2'
+approved_by:
+- role-ciso
 domains:
 - iam
 capabilities:
@@ -20,6 +23,24 @@ systems:
 - okta
 last_reviewed: '2026-07-10'
 next_review: '2027-07-10'
+history:
+- version: '1.2'
+  date: '2026-07-10'
+  change: Unconfirmed entitlements are now removed rather than carried forward.
+  approved_by:
+  - role-ciso
+- version: '1.1'
+  date: '2025-09-30'
+  change: Added last-used data to the review pack.
+  approved_by:
+  - role-ciso
+- version: '1.0'
+  date: '2025-02-11'
+  change: Initial version, written in the wiki.
+migrated_from:
+- url: https://wiki.example.com/security/access-certification
+  date: '2025-02-11'
+  label: Access certification wiki page
 ---
 
 # Access Certification Process
@@ -63,11 +84,3 @@ The failure mode is not that reviewers refuse; it is that they confirm
 everything in one click. Two countermeasures are built into step 3: the list
 shows when each entitlement was last used, and any entitlement unused for 90
 days must be justified individually.
-
-## Revision History
-
-| Date | Change |
-|---|---|
-| 2025-02-11 | Initial version |
-| 2025-09-30 | Added last-used data to the review pack |
-| 2026-07-10 | Unconfirmed entitlements are now removed rather than carried forward |

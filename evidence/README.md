@@ -3,9 +3,11 @@
 A staging area. Nothing in here is committed except this file.
 
 A collector puts an artefact somewhere the organisation already keeps such
-things — a document store, an evidence platform, a ticket — and writes back two
-facts: the URL it now lives at, and the day it was produced. Those two facts go
-into the requirement's frontmatter. The artefact does not.
+things — a document store, an evidence platform, a ticket — and writes back one
+fact: the day it was produced. That date goes into
+`program/model/evidence-state.yml`; where the evidence is kept is declared once
+in `program/model/evidence.yml`. The artefact itself does not go anywhere in
+the repository.
 
 That is deliberate, and it is the reason `.gitignore` excludes everything here.
 A committed blob stays reachable by its hash long after it is deleted, the clone

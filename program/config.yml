@@ -4,7 +4,7 @@ repo: https://github.com/kilagenhq/example-acme
 
 # How far this content has been migrated. Managed by 'kilagen update content';
 # do not edit by hand.
-schema_version: 3
+schema_version: 4
 
 # Who this program belongs to. Rendered in the dashboard's About view.
 organization:
